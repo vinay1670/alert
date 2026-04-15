@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<!-- saved from url=(0033)http://127.0.0.1:5500/prompt.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>prompt</title>
+</head>
+<body>
+    <script>
+        var prd_price= prompt("enter the product product price")
+        var prddis_percentage= prompt("enter product discount percentage")
+        var prddis_value= prd_price*prddis_percentage/100
+        var prd_gst_percentage= prompt("enter product gst percentage")
+        var prd_gst_value= prd_price*prd_gst_percentage/100
+        var final_prd_price= prd_price-prddis_value+prd_gst_value
+        alert("final product value is ..."+final_prd_price)
+    </script>
+</body></html>
